@@ -1,18 +1,17 @@
-# Environment variables
 .env
 .env.local
-
-# Python cache
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.DS_Store
+*.egg-info/
+dist/
+build/
 .pytest_cache/
 .venv/
 venv/
 env/
-
-# IDE / System files
 .vscode/
 .idea/
 Thumbs.db
